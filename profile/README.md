@@ -34,7 +34,7 @@ flowchart TB
         IM[🚢 Central de Inteligência de Importação<br/>importacao.*]
         ES[📦 Controle de Estoque<br/>estoque.*]
         DV[↩️ Devoluções<br/>devolucoes.*]
-        IR[💬 Ágora · comunicação<br/>agora.* · PWA]
+        IR[💬 Ágora · comunicação<br/>/agora · PWA]
     end
 
     P -- bilhete SSO assinado --> GF & IM & ES & DV & IR
@@ -61,7 +61,7 @@ flowchart TB
 | 💰 **Gestão Financeira** | [`Feheros-Caixa`](https://github.com/Grupo-Feheros/Feheros-Caixa) | caixa.grupofeheros.com.br | Fluxo de caixa, contas a pagar e receber, APR/DFC, projeções, empréstimos, folha |
 | 🚢 **Central de Inteligência de Importação** | [`Feheros-Importacao`](https://github.com/Grupo-Feheros/Feheros-Importacao) | importacao.grupofeheros.com.br | Processos de importação: câmbio, FINIMP, impostos, custo real, payback e leitura de PDF |
 | 📦 **Controle de Estoque** | [`Feheros-Estoque`](https://github.com/Grupo-Feheros/Feheros-Estoque) | estoque.grupofeheros.com.br | Contagens com leitor de código de barras, conferência, fechamento quinzenal, ajustes no Tiny |
-| 💬 **Ágora** | [`Feheros-Agora`](https://github.com/Grupo-Feheros/Feheros-Agora) | agora.grupofeheros.com.br | Comunicação interna no lugar do Slack: canais, mensagens diretas, menções, anexos e quadro de demandas da expedição (Mandaê, Correios, coletas) |
+| 💬 **Ágora** | [`Feheros-Agora`](https://github.com/Grupo-Feheros/Feheros-Agora) | grupofeheros.com.br/agora | Comunicação interna no lugar do Slack: canais, mensagens diretas, menções, anexos e quadro de demandas da expedição (Mandaê, Correios, coletas) |
 | ↩️ **Devoluções** | [`Feheros-Devolucoes`](https://github.com/Grupo-Feheros/Feheros-Devolucoes) | devolucoes.grupofeheros.com.br | Devoluções, Full, mimos e transferências, com fotos, vídeos, disputas e arquivamento |
 | 📊 **Gestão à Vista** | [`Feheros-Gestao-a-Vista`](https://github.com/Grupo-Feheros/Feheros-Gestao-a-Vista) | gestao-a-vista.grupofeheros.com.br | Vendas por canal, metas, projeção, produtos, clientes e indicadores (pedidos do Tiny) |
 | ✅ **Cronos** | [`Feheros-Gestao-Interna`](https://github.com/Grupo-Feheros/Feheros-Gestao-Interna) | cronos.grupofeheros.com.br | Tarefas, projetos, OKRs, campanhas, calendários e diário de bordo |
