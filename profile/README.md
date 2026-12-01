@@ -214,7 +214,6 @@ Os **7 conectores estão programados** (mesmo passo a passo: chaves → Autoriza
 | a cada **1 min** | Gestão à Vista: executor de rotinas (pedidos do Tiny a cada 5 min, status, estoque, kits, marcas, análise) |
 | a cada **30 min**, a partir das 04:00 | Atlas: sincroniza com o Tiny em etapas e gera o painel, até concluir a rodada do dia |
 | **03:30** todo dia | Backup completo no servidor: banco + `privado/` de cada sistema |
-| sem cron | Ágora: manutenção na primeira chamada do dia (cópia do SQLite, guarda 7 dias, limpeza de anexos órfãos e notificações antigas) |
 
 ---
 
